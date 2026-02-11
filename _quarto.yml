@@ -1,0 +1,21 @@
+project:
+  type: website
+
+website:
+  title: "Kiera Griffin"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - projects.qmd
+      - CV.qmd
+      - contact.qmd
+
+format:
+  html:
+    theme: lux
+    css: styles.css
+    toc: false
+
+editor: visual
+
